@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="Claude Code Docker: a terracotta terminal-pixel whale with tiny rectangular eyes" width="200">
+  <img src="assets/logo.png" alt="Claude Code Docker: a cute terracotta whale carrying containers on her back" width="200">
 </p>
 
 <h1 align="center">Claude Code Docker</h1>
