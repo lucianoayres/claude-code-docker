@@ -1,4 +1,8 @@
-# Claude Code Docker
+<p align="center">
+  <img src="assets/logo.png" alt="Claude Code Docker logo: code blocks above a terminal container" width="144" height="144">
+</p>
+
+<h1 align="center">Claude Code Docker</h1>
 
 Run Claude Code in Docker with Python, Node.js, and common development tools ready to use. Commands run inside the container; project edits appear on your machine. The container runs as a non-root user with your Ubuntu UID/GID.
 
