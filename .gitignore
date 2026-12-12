@@ -1,2 +1,6 @@
 .env
 *.log
+
+# Local checkouts and scratch projects, not part of this setup.
+/henshin-harness/
+/sample-project/
